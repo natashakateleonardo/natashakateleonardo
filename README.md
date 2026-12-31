@@ -1,16 +1,37 @@
-## Hi there 👋
+# Natasha Kate Leonardo
 
-<!--
-**natashakateleonardo/natashakateleonardo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer & UI/UX designer** · Cebu, Philippines
 
-Here are some ideas to get you started:
+*Designing spaces worth experiencing.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Dear reader,
+
+I'm an Information Technology student at Cebu Institute of Technology – University. I enjoy building digital experiences that balance thoughtful interfaces with functional, reliable software — from designing user flows to implementing APIs and integrating databases.
+
+I'm open to internship opportunities where I can contribute, collaborate and grow as a developer.
+
+## Selected projects
+
+| Project | What it demonstrates | Technologies |
+| --- | --- | --- |
+| [InkSlot](https://github.com/natashakateleonardo/inkslot) | Tattoo appointment system with guest booking, artist and admin dashboards, and an Android companion client. Includes screenshots, architecture documentation and a recorded demo. | React, Java, Spring Boot, PostgreSQL, Kotlin |
+| [Project LEVER](https://github.com/natashakateleonardo/project-lever) | Collaborative ServiceNow referral coordination prototype exploring request intake, facility selection and handoff workflows. | ServiceNow SDK, TypeScript |
+| [Notes App](https://github.com/natashakateleonardo/notes-app) | Full-stack coursework project for creating, searching and deleting notes, with a REST API and database persistence. | React, Express, Supabase |
+
+## Technical toolkit
+
+- **Languages:** Java, JavaScript, TypeScript, Kotlin, SQL
+- **Frontend:** React, HTML, CSS, Vite
+- **Backend & integration:** Spring Boot, Node.js, Express, REST APIs
+- **Data:** PostgreSQL, Supabase
+- **Development:** Git, GitHub, Maven, npm
+- **Design interests:** UI/UX design, responsive interfaces and user flows
+
+## Let's build something thoughtful.
+
+I'm interested in full-stack development, frontend engineering and UI/UX design, especially where design and development come together.
+
+Explore the project READMEs for source code, setup instructions, technical details and demonstrations.
+
+*Yours truly,*  
+**tasha**
