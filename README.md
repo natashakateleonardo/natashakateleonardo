@@ -15,6 +15,7 @@ I'm open to internship opportunities where I can contribute, collaborate and gro
 | Project | What it demonstrates | Technologies |
 | --- | --- | --- |
 | [InkSlot](https://github.com/natashakateleonardo/inkslot) | Tattoo appointment system with guest booking, artist and admin dashboards, and an Android companion client. Includes screenshots, architecture documentation and a recorded demo. | React, Java, Spring Boot, PostgreSQL, Kotlin |
+| [GIT it!](https://github.com/joanaxyz/2526-sem2-it332-34_GITit) | Collaborative gamified Git-learning platform. My contributions include dashboard metrics, interface refinements, practice-workspace styling, and animation fixes ([merged pull requests](https://github.com/joanaxyz/2526-sem2-it332-34_GITit/pulls?q=is%3Apr+is%3Amerged+author%3Anatashakateleonardo)). | React, TypeScript, Django REST Framework |
 | [Project LEVER](https://github.com/natashakateleonardo/project-lever) | Collaborative ServiceNow referral coordination prototype exploring request intake, facility selection and handoff workflows. | ServiceNow SDK, TypeScript |
 | [Notes App](https://github.com/natashakateleonardo/notes-app) | Full-stack coursework project for creating, searching and deleting notes, with a REST API and database persistence. | React, Express, Supabase |
 
